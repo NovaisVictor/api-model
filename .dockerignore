@@ -1,0 +1,13 @@
+.git
+.github
+.claude
+.env*
+node_modules
+*.md
+docker-compose*
+Dockerfile
+Makefile
+vitest.config.ts
+src/**/*.spec.ts
+.DS_Store
+.vscode
